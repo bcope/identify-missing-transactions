@@ -1,0 +1,6 @@
+cctranid,rcptid,amount,date,customer
+1001,R001,150.00,2026-01-01,Customer A
+1002,R002,225.50,2026-01-02,Customer B
+1003,R003,89.99,2026-01-03,Customer C
+1004,R004,450.00,2026-01-04,Customer D
+1005,R005,75.25,2026-01-05,Customer E
